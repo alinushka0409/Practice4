@@ -1,0 +1,83 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  text-align: center;
+  /* line-height: 1.5;
+  font-weight: 400; */
+
+  color-scheme: light dark;
+  /* color: rgba(255, 255, 255, 0.87); */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 400px;
+  padding: 20px;
+}
+
+a {
+  font-weight: bold;
+  text-decoration: inherit;
+  color: #333;
+}
+.logotype {
+  width: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+a:hover {
+  color: #a01313;
+}
+a:focus {
+  color: #a01313;
+}
+
+
+.Tasklist {
+  text-align: left !important;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.Aboutpage {
+  text-align: left !important;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  margin: 10px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  font-weight: bold;
+}
+
+
+.footer {
+  background-color: #a01313;
+  color: white;
+  margin-top: 30px;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: left;
+}
